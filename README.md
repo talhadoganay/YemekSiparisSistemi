@@ -1,2 +1,2 @@
 # YemekSiparisSistemi
-Örgün Algıritmalar Ve Programlama Dersi Dönem Projem
+Örgün Algoritmalar Ve Programlama Dersi Dönem Projem
